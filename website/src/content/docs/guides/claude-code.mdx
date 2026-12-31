@@ -86,7 +86,7 @@ providers:
 defaults:
   anthropic_dialect: anthropic
 aliases:
-  # cheap: deepseek/deepseek-chat
+  # cheap: deepseek/deepseek-flash
 ```
 
 ### Functional checks
@@ -98,7 +98,7 @@ aliases:
 - [ ] `count_tokens` still returns a number  
 - [ ] Prompt-caching / beta headers: client `anthropic-beta` values reach upstream on passthrough  
 - [ ] Model routing: bare id → anthropic default; `provider/model` and aliases  
-- [ ] Translated path (optional): `ANTHROPIC_MODEL=deepseek/deepseek-chat` — full translation; stream `input_tokens` may be 0 until final event  
+- [ ] Translated path (optional): `ANTHROPIC_MODEL=deepseek/deepseek-flash` — full translation; stream `input_tokens` may be 0 until final event  
 
 ### Negative checks
 

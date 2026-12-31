@@ -1,12 +1,12 @@
 # Windows PowerShell smoke against a running gateway.
 # Usage:
 #   $env:KEY = "sk-..."
-#   $env:MODEL = "deepseek/deepseek-chat"   # optional
+#   $env:MODEL = "deepseek/deepseek-flash"   # optional
 #   .\examples\curl-openai.ps1
 
 $ErrorActionPreference = "Stop"
 $Gateway = if ($env:GATEWAY) { $env:GATEWAY } else { "http://localhost:8787" }
-$Model = if ($env:MODEL) { $env:MODEL } else { "deepseek/deepseek-chat" }
+$Model = if ($env:MODEL) { $env:MODEL } else { "deepseek/deepseek-flash" }
 if (-not $env:KEY) { throw "set `$env:KEY to an api key valid for the target provider" }
 
 Write-Host "== non-streaming =="

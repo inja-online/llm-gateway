@@ -48,7 +48,7 @@ defaults:
   anthropic_dialect: anthropic
 aliases:
   # optional
-  # cheap: deepseek/deepseek-chat
+  # cheap: deepseek/deepseek-flash
 ```
 
 ### 2. Env + Claude Code
@@ -74,7 +74,7 @@ With **edge_auth** enabled, set `ANTHROPIC_API_KEY` to a configured edge key and
 - [ ] `count_tokens` still returns a number (proxy or estimate)
 - [ ] Prompt-caching / beta headers: client `anthropic-beta` values reach upstream on passthrough (see header forward list)
 - [ ] Model routing: bare id → anthropic default; `provider/model` and aliases
-- [ ] Translated path (optional): `ANTHROPIC_MODEL=deepseek/deepseek-chat` — expect full translation; stream `input_tokens` may be 0 until final event (documented caveat)
+- [ ] Translated path (optional): `ANTHROPIC_MODEL=deepseek/deepseek-flash` — expect full translation; stream `input_tokens` may be 0 until final event (documented caveat)
 
 ### 4. Negative checks
 

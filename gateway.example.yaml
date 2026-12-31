@@ -266,7 +266,8 @@ defaults:
 #   timeout: 2s
 
 aliases:
-  fast: deepseek/deepseek-chat
+  # Model alias (updated 2026-12-31) — DeepSeek; see api-docs.deepseek.com
+  fast: deepseek/deepseek-flash
   grok: xai/grok-3
   gemini: google/gemini-2.0-flash
   # Model aliases (updated 2026-07-24) — Moonshot/Kimi; verify with GET /v1/models

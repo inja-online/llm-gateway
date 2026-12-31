@@ -158,7 +158,7 @@ defaults:
   google_dialect: google
 
 aliases:
-  fast: deepseek/deepseek-chat
+  fast: deepseek/deepseek-flash
 
 hooks:
   jsonl:
@@ -340,7 +340,7 @@ Formal product decision (**Option A** permanent 501): [docs/conversations-decisi
 
 Public `model` resolves in order:
 
-1. **`aliases`** — exact match (`fast` → `deepseek/deepseek-chat`)
+1. **`aliases`** — exact match (`fast` → `deepseek/deepseek-flash`)
 2. **`provider/model`** — first segment is a configured provider name
 3. **Bare id** — dialect default (`defaults.openai_dialect` / `anthropic_dialect` / `google_dialect`)
 
@@ -564,7 +564,7 @@ Point Claude Code at the gateway (Anthropic Messages ingress). Same-family Anthr
 ```bash
 export ANTHROPIC_BASE_URL=http://localhost:8787
 export ANTHROPIC_API_KEY=sk-…   # or edge key when edge_auth is on
-# optional: ANTHROPIC_MODEL=deepseek/deepseek-chat
+# optional: ANTHROPIC_MODEL=deepseek/deepseek-flash
 claude
 ```
 
