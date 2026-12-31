@@ -19,6 +19,10 @@ Release process: tag `vX.Y.Z` → GitHub Actions builds multi-arch binaries. PRs
 
 ## [Unreleased]
 
+### Fixed
+
+- **Docs / examples:** use `deepseek-flash` instead of the retired `deepseek-chat` and `deepseek-coder` model ids in the README, example config, example scripts, and guides.
+
 ## [0.4.0] — 2026-09-04
 
 Operator dashboard SPA at `/ui`, JSON/SSE API at `/v1/dashboard`, OpenAI refusal translation, and stability hardening.

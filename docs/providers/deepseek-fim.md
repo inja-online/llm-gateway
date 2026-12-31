@@ -1,6 +1,6 @@
 # DeepSeek Completions / FIM (#90)
 
-**Last updated:** 2026-07-21  
+**Last updated:** 2026-12-31  
 **Status:** Implemented (experimental)  
 **Kind:** `openai_compat`
 
@@ -35,7 +35,7 @@ curl -s http://localhost:8787/beta/completions \
   -H "Authorization: Bearer $DEEPSEEK_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "deepseek/deepseek-coder",
+    "model": "deepseek/deepseek-flash",
     "prompt": "def add(a, b):",
     "suffix": "\n    return a + b",
     "max_tokens": 64

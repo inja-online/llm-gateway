@@ -7,7 +7,7 @@
 #
 # Usage:
 #   KEY=sk-ant-... ./claude-code.sh                       # default provider
-#   KEY=sk-... MODEL=ds/deepseek-chat ./claude-code.sh    # explicit provider
+#   KEY=sk-... MODEL=ds/deepseek-flash ./claude-code.sh    # explicit provider
 #
 # Multi-provider (Claude + GPT + Grok) with profiles:
 #   ./examples/claude-code-multi.sh multi
